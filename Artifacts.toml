@@ -1,160 +1,160 @@
 [[FFplay]]
 arch = "aarch64"
-git-tree-sha1 = "1abf7a68adc03f19abc3ca951ea7a12209ae7aa1"
+git-tree-sha1 = "80bb9889ae39083a2f1f75b1d45d71ddcb3e9124"
 os = "macos"
 
     [[FFplay.download]]
-    sha256 = "85db1f74845088ffad068d3ceb428d2a56d8224516e18fbc352e02cf69be13a7"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.aarch64-apple-darwin.tar.gz"
+    sha256 = "0ba890f52c68e471952785d19c58900565899cf88f9d60924fc99db5fe79adf2"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.aarch64-apple-darwin.tar.gz"
 [[FFplay]]
 arch = "aarch64"
-git-tree-sha1 = "3c2a37179f189aa4a62af945618c7f76c22052ff"
+git-tree-sha1 = "3fb49bf3257d690d6eeceea74867a1ccd8cbcb5a"
 libc = "glibc"
 os = "linux"
 
     [[FFplay.download]]
-    sha256 = "e29d0790f98468b7ed3bcdff039b8e8efd9b20f1681a18df60a78daf1cf34e34"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.aarch64-linux-gnu.tar.gz"
+    sha256 = "00f7a329ed35a15063a82a2d3ce7c837f8f1c3b934dac7972ee242d38e6bb602"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.aarch64-linux-gnu.tar.gz"
 [[FFplay]]
 arch = "aarch64"
-git-tree-sha1 = "69b5a5e3769c80afc14ae4dd28908500390c2135"
+git-tree-sha1 = "f04aab7ad203442803340c4c1e4b44947c4b01c8"
 libc = "musl"
 os = "linux"
 
     [[FFplay.download]]
-    sha256 = "fe5d8ccdf80736dc0d2abb3e4d31d6790091c12fef49b80fa9be86c1f4226a16"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.aarch64-linux-musl.tar.gz"
+    sha256 = "eb60653146bc03f8c16aa3e228bb30bfe1e9495066640b3f995a4aee675ee3e9"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.aarch64-linux-musl.tar.gz"
 [[FFplay]]
 arch = "aarch64"
-git-tree-sha1 = "81ec037ad8568715c48a18b0168e96178880a88f"
+git-tree-sha1 = "f60d14f2222d229425f01ee132c8a3502834ff11"
 os = "freebsd"
 
     [[FFplay.download]]
-    sha256 = "145abb664dbee1cdadef38b7dbc1e919439129cba27f4cdb89077307ec22fdc4"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "5a7dc6b774a7e5d7ee9d7adab4561245668bf0d7cc7c6f88c42255ebf79e0e25"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.aarch64-unknown-freebsd.tar.gz"
 [[FFplay]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "d79f3bad86c0c80dbca3688d70a1fc18aea2837c"
+git-tree-sha1 = "57ba3af90830551048707186f2ba5f54233049d6"
 libc = "glibc"
 os = "linux"
 
     [[FFplay.download]]
-    sha256 = "bbe627e8d88c0d953525acea5c5b21692b0938aca58d6ef530f646ec61da0e58"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "b4de1fe86d4f149f34641d70d4517afa1baa64c484e3c9d2a92da8a5fdaaad5a"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.armv6l-linux-gnueabihf.tar.gz"
 [[FFplay]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "19de7be15d5ad4f3cf6946827d5d5df0824ef3e2"
+git-tree-sha1 = "c162b820d9ddcfe5c821e8480716dbd75bad008d"
 libc = "musl"
 os = "linux"
 
     [[FFplay.download]]
-    sha256 = "cfad41ae55bfd9352698c6f0ebb0b57d648f79d451a83a19bf554ea74c523370"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "fb6bb025e42ba62d4ec9537eee656894a87e1cc497e3f8e3aaf3ea647a823a80"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.armv6l-linux-musleabihf.tar.gz"
 [[FFplay]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "4c503b29e7238b2b55a1b7739e1680d4ec747d63"
+git-tree-sha1 = "4b0188ea7f3be57aba46de0960adbe110c34bdc7"
 libc = "glibc"
 os = "linux"
 
     [[FFplay.download]]
-    sha256 = "e80c9503b1b1b4039ba55e704c5ba26f74ae2578d9ca7c3d85b6e37da4bc1a22"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "6f2358a2d6ab43d3160f09a649a1a4e07002da2856e0e9e3a2dc15cd4078103e"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.armv7l-linux-gnueabihf.tar.gz"
 [[FFplay]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "2f4364c1579582fe4c2fe77c3ce55ea0cf784bfa"
+git-tree-sha1 = "3375539ab0e53af279a5b0d82efcc722260f68a1"
 libc = "musl"
 os = "linux"
 
     [[FFplay.download]]
-    sha256 = "a8bcdf619ef9690d793c88e4f97c011c3fad68a4e1c7f79468d5c77e74945024"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "15e0c1c37495cc7a5125f6c7eb2995a559a70a919942cf790a0bd7771b1776fb"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.armv7l-linux-musleabihf.tar.gz"
 [[FFplay]]
 arch = "i686"
-git-tree-sha1 = "732b8ffd0724c6b64fe54b4d5135402da3625e7b"
+git-tree-sha1 = "39d012e2b9b4681a6d0372a831583ea5b47f44ca"
 libc = "glibc"
 os = "linux"
 
     [[FFplay.download]]
-    sha256 = "4cad1bfa4e09cbc336d8aaefbe3a179028d0c4a9a0b88de3adf5d1e27f3b9e5b"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.i686-linux-gnu.tar.gz"
+    sha256 = "31545da27a91bc5ce1bff5139ea18b7237719d3594b441d683e7955951ef49fd"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.i686-linux-gnu.tar.gz"
 [[FFplay]]
 arch = "i686"
-git-tree-sha1 = "5a81df43069c7a4e28e4b3338b71b00a72b3bf40"
+git-tree-sha1 = "5984b7d697f79e773a3db4d5723a8865bbb4071b"
 libc = "musl"
 os = "linux"
 
     [[FFplay.download]]
-    sha256 = "f28e7621f38bc751e7647e0892ceae657aeee753f09867e3f9f78ffec66a16e8"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.i686-linux-musl.tar.gz"
+    sha256 = "26b2713df7c1c2b91330f775c5f128b8a0472194e53afac582bbe1a9300b7fa8"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.i686-linux-musl.tar.gz"
 [[FFplay]]
 arch = "i686"
-git-tree-sha1 = "e152d08de0f505a938f3554ca4e9d8df67dcb0a2"
+git-tree-sha1 = "04d608a6604cd22a365430e2a6e1a102f50a2ea0"
 os = "windows"
 
     [[FFplay.download]]
-    sha256 = "a6912f94aa9d2121ea6631479fdca305e1e5a081609de4edafa6c6d9c3bfa1c5"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.i686-w64-mingw32.tar.gz"
+    sha256 = "916707f2c970d3e10a7a8f6871a37af10a0a2ef778995435af4d93a7cd55d8e4"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.i686-w64-mingw32.tar.gz"
 [[FFplay]]
 arch = "powerpc64le"
-git-tree-sha1 = "4a8211262790a2bb7e449522640b13ceb763ad96"
+git-tree-sha1 = "67f7c0767242ebfd63f613b8218dcfb20dca2db5"
 libc = "glibc"
 os = "linux"
 
     [[FFplay.download]]
-    sha256 = "8b16e6345be149a566e8a6b8c0bb359f31ba8897e7264a177cced2b2b023bccc"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "118bb52bb89fbf05a764b4f3119b3007fa0547fe7d8c7b796e48e5bbae984346"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.powerpc64le-linux-gnu.tar.gz"
 [[FFplay]]
 arch = "riscv64"
-git-tree-sha1 = "c9aa93e4091137969cb832705183cff30bbde990"
+git-tree-sha1 = "ccdf65cae848b449e25b28f22ce49c0cfe2c8a8a"
 libc = "glibc"
 os = "linux"
 
     [[FFplay.download]]
-    sha256 = "5852d3c16a087275656115edb58e60e8a69d1d8c49d1fa6e6c92b8ed9225b7e0"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.riscv64-linux-gnu.tar.gz"
+    sha256 = "fbec3a88375f3b52b319d8f9e01aa3ff4f229ece6e86cad2a401eeddfac021ec"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.riscv64-linux-gnu.tar.gz"
 [[FFplay]]
 arch = "x86_64"
-git-tree-sha1 = "5c2cc06cb104f5c274065a26a34d20a6633a987c"
+git-tree-sha1 = "726f3063be21e980750181d2cd962b34fdf71975"
 os = "macos"
 
     [[FFplay.download]]
-    sha256 = "fd60aece52ca9ed3f79c52ae91cf75504098ae5cfdba1bacdd3b5c712c9eaa0c"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.x86_64-apple-darwin.tar.gz"
+    sha256 = "55c7b6a81901182e54eb5699fc629db903750f380cc64f08de493ab53921f685"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.x86_64-apple-darwin.tar.gz"
 [[FFplay]]
 arch = "x86_64"
-git-tree-sha1 = "f389567b451cacb80412bd8aa23e8ebd20258f48"
+git-tree-sha1 = "8f449256401d323ffe1b99f1b1047c264a69f223"
 libc = "glibc"
 os = "linux"
 
     [[FFplay.download]]
-    sha256 = "d5985498101210331775c0cc604952b8320266ad3895cb6abcc1a7c2333c4f3b"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.x86_64-linux-gnu.tar.gz"
+    sha256 = "cd353ccf59575ccb1a08716f86346113d00cee837011e5a9c4a074bf0f2c80d8"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.x86_64-linux-gnu.tar.gz"
 [[FFplay]]
 arch = "x86_64"
-git-tree-sha1 = "91d4932ea045a939b9e86b7fe7503162b58ccfab"
+git-tree-sha1 = "1c5100c1a9a641208997503321f6166888289f62"
 libc = "musl"
 os = "linux"
 
     [[FFplay.download]]
-    sha256 = "b40e168259cb27195926b8677f7b53622602a541e9d74bc1eef30730d8b7b249"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.x86_64-linux-musl.tar.gz"
+    sha256 = "430283052efa307b1dff98cfd3a7f08093cc252252c862e943d2eb016901415f"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.x86_64-linux-musl.tar.gz"
 [[FFplay]]
 arch = "x86_64"
-git-tree-sha1 = "8e35a57edd199d26f311e439477378d2a2978664"
+git-tree-sha1 = "9f445335b2ea7b9cbb835426d9f2ef1e2ce4a5e9"
 os = "freebsd"
 
     [[FFplay.download]]
-    sha256 = "51558e43a3fb029ca96b8ecc9cedc6648fd2d18aae36ccf6d36e1b918280e50a"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "837e6e992fdf14b75a40acb6654a7d193403545c7f41c972d4e11d1c0132087e"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.x86_64-unknown-freebsd.tar.gz"
 [[FFplay]]
 arch = "x86_64"
-git-tree-sha1 = "cb34a0f132a01d953e62075b3622478fd36bf07a"
+git-tree-sha1 = "f6a49b63bfd6031588f336e2b4efe537db371f73"
 os = "windows"
 
     [[FFplay.download]]
-    sha256 = "6e51939af5abe51a08ea37946e5483d3fde0c636662afe98c2719d7ec27d8486"
-    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.0.1+0/FFplay.v9.0.1.x86_64-w64-mingw32.tar.gz"
+    sha256 = "ebd7dc0f4a188c4f198a03b22b2bb9af62462bdfa9224d868abba6a1c4781550"
+    url = "https://github.com/JuliaBinaryWrappers/FFplay_jll.jl/releases/download/FFplay-v9.1.0+0/FFplay.v9.1.0.x86_64-w64-mingw32.tar.gz"
